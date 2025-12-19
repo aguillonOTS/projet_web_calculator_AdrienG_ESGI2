@@ -1,12 +1,7 @@
 /**
- * Additionne deux nombres.
+ * Fonctions de calcul (Principes SOLID : Responsabilité unique)
  * @param {number} a
  * @param {number} b
- */
-const add = (a, b) => a + b;
-const subtract = (a, b) => a - b;
-
- * Fonctions de calcul (Principes SOLID : Responsabilité unique)
  */
 const add = (a, b) => a + b;
 const subtract = (a, b) => a - b;
